@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RagStack.Api/RagStack.Api.csproj" />
+    <Project Path="src/RagStack.Application/RagStack.Application.csproj" />
+    <Project Path="src/RagStack.Domain/RagStack.Domain.csproj" />
+    <Project Path="src/RagStack.Infrastructure/RagStack.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RagStack.Tests/RagStack.Tests.csproj" />
+  </Folder>
+</Solution>
